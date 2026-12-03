@@ -1,15 +1,14 @@
 import { defineConfig } from 'relizy'
 
-const packages = ['packages/*']
-
 export default defineConfig({
   hooks: {
     'before:commit-and-tag': 'git add ./registry ./packages/schema',
     'success:bump': `pnpm --filter='@distkit/schema' generate:json-schemas && pnpm --filter='@distkit/schema' build:registry`,
   },
+  includeDepsCommits: true,
   monorepo: {
-    includePrivates: true,
-    packages,
+    packages: ['packages/*'],
+    privatePackages: 'release',
     versionMode: 'unified',
   },
   projectName: 'distkit',
@@ -17,19 +16,22 @@ export default defineConfig({
     access: 'public',
     buildCmd: 'pnpm build',
     packageManager: 'pnpm',
-    packages,
     registry: 'https://registry.npmjs.org',
   },
+  templates: {
+    changelogTitle: '{{newVersion}} [{{date}}]',
+    emptyChangelogContent: 'No relevant changes since last release',
+  },
   types: {
-    build: { semver: 'patch', title: 'Builds' },
+    build: false,
     chore: { semver: 'patch', title: 'Chores' },
-    ci: { semver: 'patch', title: 'Continuous Integrations' },
+    ci: false,
     docs: { semver: 'patch', title: 'Documentation' },
-    feat: { semver: 'minor', title: 'Added' },
-    fix: { semver: 'patch', title: 'Fixed' },
+    feat: { semver: 'patch', title: 'Features' },
+    fix: { semver: 'patch', title: 'Bug Fixes' },
     perf: { semver: 'patch', title: 'Performance' },
     refactor: { semver: 'patch', title: 'Refactors' },
-    style: { semver: 'patch', title: 'Styling' },
-    test: { semver: 'patch', title: 'Tests' },
+    styles: false,
+    test: false,
   },
 })
