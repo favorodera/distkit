@@ -19,14 +19,14 @@
     "access": "restricted"
   },
   "engines": {
-    "node": ">=26.13.1"
+    "node": ">=26.14.0"
   },
   "scripts": {
     "distkit": "pnpm exec distkit"
   },
   "dependencies": {
     "@distkit/core": "workspace:*",
-    "notform": "^4.0.2",
+    "notform": "^4.1.0",
     "ofetch": "^1.5.1"
   }
 }
