@@ -13,16 +13,16 @@ catalog:
     '@vitest/ui': ^4.1.12
     c12: 4.0.0-rc.4
     citty: ^0.2.2
-    eslint: ^10.15.0
+    eslint: ^10.16.0
     fs-extra: ^11.4.1
     json5: ^2.2.3
     nypm: ^0.6.12
     ofetch: ^1.5.1
     pathe: ^2.0.3
-    pkg-pr-new: ^0.0.94
+    pkg-pr-new: ^0.0.95
     relizy: ^2.4.0
     tinyglobby: ^0.2.17
-    tsdown: ^0.23.7
+    tsdown: ^0.23.8
     tsx: ^4.23.15
     turbo: ^2.11.13
     typebox: ^1.4.7
