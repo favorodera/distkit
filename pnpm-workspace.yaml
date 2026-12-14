@@ -9,7 +9,7 @@ catalog:
     '@clack/prompts': ^1.9.0
     '@favorodera/eslint-config': ^3.6.1
     '@types/fs-extra': ^11.0.4
-    '@types/node': ^26.6.11
+    '@types/node': ^26.6.12
     '@vitest/ui': ^4.1.12
     c12: 4.0.0-rc.4
     citty: ^0.2.2
@@ -22,10 +22,10 @@ catalog:
     pkg-pr-new: ^0.0.95
     relizy: ^2.4.0
     tinyglobby: ^0.2.17
-    tsdown: ^0.23.8
+    tsdown: ^0.23.10
     tsx: ^4.23.15
-    turbo: ^2.11.13
-    typebox: ^1.4.7
+    turbo: ^2.11.14
+    typebox: ^1.4.9
     typescript: ^6.0.3
     vitest: ^4.1.12
     yaml: ^2.9.1
