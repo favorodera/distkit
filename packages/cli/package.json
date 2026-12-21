@@ -36,7 +36,7 @@
     "access": "restricted"
   },
   "engines": {
-    "node": ">=26.15.0"
+    "node": ">=26.15.1"
   },
   "scripts": {
     "build": "tsdown",
