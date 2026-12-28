@@ -28,8 +28,8 @@ body:
     id: version
     attributes:
       label: Version
-      description: The package and version you use.
-      placeholder: 'e.g. distkit@x.y.z'
+      description: The package and version you use, plus your Node.js version.
+      placeholder: 'e.g. @distkit/cli@x.y.z with Node.js 26'
     validations:
       required: true
 
