@@ -7,7 +7,7 @@ packages:
 
 catalog:
     '@clack/prompts': ^1.9.0
-    '@favorodera/eslint-config': ^3.6.1
+    '@favorodera/eslint-config': ^5.0.0
     '@types/fs-extra': ^11.0.4
     '@types/node': ^26.6.12
     '@vitest/ui': ^5.1.2
